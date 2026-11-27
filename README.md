@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0209-minimum-size-subarray-sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
@@ -43,4 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
+## Two Pointers
+|  |
+| ------- |
+| [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
+## Sorting
+|  |
+| ------- |
+| [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
 <!---LeetCode Topics End-->
