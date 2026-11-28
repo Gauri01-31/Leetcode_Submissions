@@ -60,4 +60,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0137-single-number-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
+## Depth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
