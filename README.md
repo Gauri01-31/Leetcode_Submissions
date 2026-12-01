@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
