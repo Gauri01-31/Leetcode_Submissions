@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0137-single-number-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0137-single-number-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0091-decode-ways](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0091-decode-ways) |
 | [0639-decode-ways-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0639-decode-ways-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0018-4sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -67,14 +70,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0133-clone-graph) |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
@@ -91,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
