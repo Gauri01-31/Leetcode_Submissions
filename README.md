@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0137-single-number-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0137-single-number-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0018-4sum) |
 | [0147-insertion-sort-list](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0147-insertion-sort-list) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Bit Manipulation
 |  |
@@ -103,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
