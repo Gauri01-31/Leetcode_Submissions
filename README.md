@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0018-4sum) |
+| [0147-insertion-sort-list](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0147-insertion-sort-list) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 ## Bit Manipulation
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
+| [0147-insertion-sort-list](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0147-insertion-sort-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
