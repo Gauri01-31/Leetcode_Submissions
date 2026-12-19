@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Matrix
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
 | [0639-decode-ways-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0639-decode-ways-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0031-next-permutation) |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
