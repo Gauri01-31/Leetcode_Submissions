@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0031-next-permutation) |
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0137-single-number-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Simulation
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
