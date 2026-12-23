@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0091-decode-ways](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
+| [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
 | [0639-decode-ways-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0639-decode-ways-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
 ## Union-Find
 |  |
 | ------- |
@@ -137,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
+## Stack
+|  |
+| ------- |
+| [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
