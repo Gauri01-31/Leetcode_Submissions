@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0006-zigzag-conversion) |
 | [0091-decode-ways](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
 | [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
