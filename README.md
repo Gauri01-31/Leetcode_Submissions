@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0147-insertion-sort-list) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
