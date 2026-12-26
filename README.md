@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 | [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0139-word-break) |
 | [0639-decode-ways-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0639-decode-ways-ii) |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 ## Math
 |  |
 | ------- |
@@ -84,11 +86,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0147-insertion-sort-list) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 | [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0137-single-number-ii) |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 ## Hash Table
 |  |
 | ------- |
@@ -149,4 +153,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
+## Backtracking
+|  |
+| ------- |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
+## Greedy
+|  |
+| ------- |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
+## Enumeration
+|  |
+| ------- |
+| [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 <!---LeetCode Topics End-->
