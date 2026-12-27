@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0639-decode-ways-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0639-decode-ways-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0031-next-permutation) |
 | [0142-linked-list-cycle-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2697-lexicographically-smallest-palindrome](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [2708-maximum-strength-of-a-group](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/2708-maximum-strength-of-a-group) |
 ## Enumeration
 |  |
