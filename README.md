@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0059-spiral-matrix-ii) |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/0224-basic-calculator) |
 | [3360-stone-removal-game](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Gauri01-31/Leetcode_Submissions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
